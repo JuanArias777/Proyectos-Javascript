@@ -1,0 +1,96 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  display: flex;
+  height: 100vh;
+}
+
+/* Panel lateral */
+.sidebar {
+  width: 200px;
+  background: #f0f0f0;
+  border-right: 2px solid #ccc;
+  padding: 20px;
+}
+
+/* Contenido principal */
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+
+/* Título */
+.header {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+/* Input para nueva tarea */
+.task-input {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+.task-input input {
+  flex: 1;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+}
+
+.task-input button {
+  padding: 10px 20px;
+  background: #4CAF50;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+.task-input button:hover {
+  background: #45a049;
+}
+
+/* Lista de tareas */
+.task-list {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.task {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid #ddd;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  background: #fff;
+  transition: background 0.2s;
+}
+
+.task:hover {
+  background: #f9f9f9;
+}
+
+.task .left {
+  display: flex;
+  align-items: center;
+}
+
+.task input[type="checkbox"] {
+  margin-right: 10px;
+}
+
+.task .icons span {
+  margin-left: 10px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.task.completed .text {
+  text-decoration: line-through;
+  color: gray;
+}
